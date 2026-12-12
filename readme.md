@@ -2,7 +2,7 @@
 
 # Midasbuy HTTP API reference
 
-**[Quick start](#quick-start)** · [Endpoints](#endpoints) · [Rate limits](#rate-limits) · [Status codes](#status-codes) · [Errors](#error-messages)
+**[<kbd>Quick start</kbd>](#quick-start)** · [<kbd>Endpoints</kbd>](#endpoints) · [<kbd>Rate limits</kbd>](#rate-limits) · [<kbd>Status codes</kbd>](#status-codes) · [<kbd>Errors</kbd>](#error-messages)
 
 Look up a player, redeem a code and review previous attempts. This repository contains the HTTP reference and examples for Python and Node.js.
 
@@ -17,7 +17,7 @@ curl -X POST https://example.com/info \
   -d '{"player_id":"<player-id>"}'
 ```
 
-[API access](https://t.me/exfador) · [Service updates](https://t.me/midasbuyapi)
+[<kbd>API access</kbd>](https://t.me/exfador) · [<kbd>Service updates</kbd>](https://t.me/midasbuyapi)
 
 ## Endpoints
 
@@ -84,7 +84,7 @@ Redeem a Midasbuy code on the given player account.
 ```
 
 Possible reasons: invalid code · already used · expired · player not found ·
-authorization outdated · generic failure. See **[Error messages](#error-messages)**
+authorization outdated · generic failure. See **[<kbd>Error messages</kbd>](#error-messages)**
 for exact RU/EN texts.
 
 ---
@@ -112,7 +112,7 @@ Look up player info by `player_id`.
 ```
 
 **Failure** (`success: false`) — player not found · authorization outdated ·
-generic failure. See **[Error messages](#error-messages)**.
+generic failure. See **[<kbd>Error messages</kbd>](#error-messages)**.
 
 ---
 
@@ -258,5 +258,5 @@ on the very next API call.
 
 ## Contacts
 
-- 🔑 **Buy an API key** — [@exfador](https://t.me/exfador)
-- 📣 **News & updates** — [@midasbuyapi](https://t.me/midasbuyapi)
+- 🔑 **Buy an API key** — [<kbd>@exfador</kbd>](https://t.me/exfador)
+- 📣 **News & updates** — [<kbd>@midasbuyapi</kbd>](https://t.me/midasbuyapi)
