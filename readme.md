@@ -2,7 +2,7 @@
 
 # Midasbuy HTTP API reference
 
-**[<kbd>Quick start</kbd>](#quick-start)** · [<kbd>Endpoints</kbd>](#endpoints) · [<kbd>Rate limits</kbd>](#rate-limits) · [<kbd>Status codes</kbd>](#status-codes) · [<kbd>Errors</kbd>](#error-messages)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-quick-start-d125.svg" alt="Quick start" align="middle">](#quick-start) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-endpoints-e84f.svg" alt="Endpoints" align="middle">](#endpoints) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-rate-limits-3537.svg" alt="Rate limits" align="middle">](#rate-limits) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-status-codes-11a2.svg" alt="Status codes" align="middle">](#status-codes) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-errors-347b.svg" alt="Errors" align="middle">](#error-messages)
 
 Look up a player, redeem a code and review previous attempts. This repository contains the HTTP reference and examples for Python and Node.js.
 
@@ -17,7 +17,7 @@ curl -X POST https://example.com/info \
   -d '{"player_id":"<player-id>"}'
 ```
 
-[<kbd>API access</kbd>](https://t.me/exfador) · [<kbd>Service updates</kbd>](https://t.me/midasbuyapi)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-api-access-2c6a.svg" alt="API access" align="middle">](https://t.me/exfador) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-service-updates-4215.svg" alt="Service updates" align="middle">](https://t.me/midasbuyapi)
 
 ## Endpoints
 
@@ -84,7 +84,7 @@ Redeem a Midasbuy code on the given player account.
 ```
 
 Possible reasons: invalid code · already used · expired · player not found ·
-authorization outdated · generic failure. See **[<kbd>Error messages</kbd>](#error-messages)**
+authorization outdated · generic failure. See **[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-error-messages-fbca.svg" alt="Error messages" align="middle">](#error-messages)**
 for exact RU/EN texts.
 
 ---
@@ -112,7 +112,7 @@ Look up player info by `player_id`.
 ```
 
 **Failure** (`success: false`) — player not found · authorization outdated ·
-generic failure. See **[<kbd>Error messages</kbd>](#error-messages)**.
+generic failure. See **[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-error-messages-fbca.svg" alt="Error messages" align="middle">](#error-messages)**.
 
 ---
 
@@ -258,5 +258,5 @@ on the very next API call.
 
 ## Contacts
 
-- 🔑 **Buy an API key** — [<kbd>@exfador</kbd>](https://t.me/exfador)
-- 📣 **News & updates** — [<kbd>@midasbuyapi</kbd>](https://t.me/midasbuyapi)
+- 🔑 **Buy an API key** — [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-exfador-787b.svg" alt="@exfador" align="middle">](https://t.me/exfador)
+- 📣 **News & updates** — [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-midasbuyapi-4748.svg" alt="@midasbuyapi" align="middle">](https://t.me/midasbuyapi)
