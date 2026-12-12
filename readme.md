@@ -1,7 +1,7 @@
 <h1 align="center">Midasbuy Redeem API</h1>
 
 <p align="center">
-  Lightweight HTTP API for redeeming Midasbuy codes and looking up player info.
+  HTTP API documentation for player lookup, Midasbuy code redemption and request history.
   <br/>
   <sub>Per-key quotas · per-IP guard · encrypted cookies at rest · Telegram bot admin.</sub>
 </p>
@@ -14,6 +14,10 @@
 </p>
 
 ---
+
+**[Quick start](#quick-start) · [Endpoints](#endpoints) · [Rate limits](#rate-limits) · [Error messages](#error-messages)**
+
+This repository contains the API reference and request examples. Start with the player lookup endpoint to check the player details before redeeming a code.
 
 ## Quick start
 
