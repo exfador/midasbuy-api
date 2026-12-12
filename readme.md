@@ -1,39 +1,23 @@
-<h1 align="center">Midasbuy Redeem API</h1>
+![Midasbuy API](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-midasbuy-api.png)
 
-<p align="center">
-  HTTP API documentation for player lookup, Midasbuy code redemption and request history.
-  <br/>
-  <sub>Per-key quotas · per-IP guard · encrypted cookies at rest · Telegram bot admin.</sub>
-</p>
+# Midasbuy HTTP API reference
 
-<p align="center">
-  <a href="https://t.me/exfador"><img src="https://img.shields.io/badge/Buy_API_key-@exfador-2CA5E0?logo=telegram&logoColor=white" alt="Buy"></a>
-  <a href="https://t.me/midasbuyapi"><img src="https://img.shields.io/badge/News-@midasbuyapi-229ED9?logo=telegram&logoColor=white" alt="Channel"></a>
-  <img src="https://img.shields.io/badge/node-%E2%89%A518-3C873A?logo=node.js&logoColor=white" alt="Node">
-  <img src="https://img.shields.io/badge/python-%E2%89%A53.10-3776AB?logo=python&logoColor=white" alt="Python">
-</p>
+**[Quick start](#quick-start)** · [Endpoints](#endpoints) · [Rate limits](#rate-limits) · [Status codes](#status-codes) · [Errors](#error-messages)
 
----
-
-**[Quick start](#quick-start) · [Endpoints](#endpoints) · [Rate limits](#rate-limits) · [Error messages](#error-messages)**
-
-This repository contains the API reference and request examples. Start with the player lookup endpoint to check the player details before redeeming a code.
+Look up a player, redeem a code and review previous attempts. This repository contains the HTTP reference and examples for Python and Node.js.
 
 ## Quick start
 
+Start with a player lookup. Compare the returned nickname with the intended recipient before submitting a redemption. Replace the example URL and placeholders with values for your deployment.
+
 ```bash
-curl -X POST http://<your-server>:8000/redeem \
+curl -X POST https://example.com/info \
   -H "x-key: <api-key>" \
   -H "Content-Type: application/json" \
-  -d '{"player_id":"51569444543","code":"Grmndgic2f2272H8be"}'
+  -d '{"player_id":"<player-id>"}'
 ```
 
-```json
-{ "success": true, "message": "Code redeemed successfully", "nickname": "GNCOD" }
-```
-
-> The `x-key` is issued via the Telegram bot. Buy one from **[@exfador](https://t.me/exfador)**.
-> Updates and announcements: **[@midasbuyapi](https://t.me/midasbuyapi)**.
+[API access](https://t.me/exfador) · [Service updates](https://t.me/midasbuyapi)
 
 ## Endpoints
 
