@@ -4,7 +4,7 @@
 
 **Midasbuy API** is an independent HTTP API for PUBG Mobile player lookup and code redemption. Check the recipient’s nickname with `/info` or send a **Player ID** and an existing code directly to `/redeem`. Delivery typically takes **2–10 seconds**. The success response includes the nickname.
 
-[Документация на русском](./README.ru.md) · [OpenAPI 3.0 specification](./openapi.json) · [cURL, Python and Node.js examples](#quick-start)
+[COXERHUB API docs](https://coxerhub.com/midasbuy/) · [Документация на русском](./README.ru.md) · [OpenAPI 3.0](./openapi.json) · [Code examples](#quick-start)
 
 > [!IMPORTANT]
 > **We do not sell UC.** Direct UC purchases are only planned. You provide the codes.
@@ -26,19 +26,19 @@
 
 ## Quick start
 
-**Using an API client?** Import [openapi.json](./openapi.json) as an OpenAPI 3.0 definition. Replace the placeholder server URL with your API base URL, configure the `x-key` header locally and try `POST /info` first. The examples below use the same request bodies.
+**Using an API client?** Import [openapi.json](./openapi.json) as an OpenAPI 3.0 definition. Select the COXERHUB server after confirming its address in the [Telegram bot](https://t.me/midasbuyapi_bot). Configure the `x-key` header locally and try `POST /info` first. The examples below use the same request bodies.
 
 1. [Contact @exfador](https://t.me/exfador) for access. The Telegram bot issues your API key.
 2. Connect your Midasbuy account in the bot. Choose English or Russian for response messages.
 3. Set the environment variables below on your server. Use the base URL provided with your access, without a trailing slash.
 
 ```bash
-export MIDASBUY_URL='https://api.example.invalid'
+export MIDASBUY_URL='https://coxerhub.com/midasbuy'
 export MIDASBUY_KEY='<api-key>'
 export PLAYER_ID='<player-id>'
 ```
 
-`api.example.invalid` is a placeholder. Send **POST** requests with an `x-key` header and a JSON body up to **16 KB**.
+Confirm the base URL in the bot before using a key. Send **POST** requests with an `x-key` header and a JSON body up to **16 KB**.
 
 ### Verify the recipient with cURL
 
@@ -251,7 +251,7 @@ The outer `success` describes the history request. Each entry has its own `succe
 | IP address | 30 requests per rolling 60 seconds |
 | Server | 10 concurrent `/redeem` requests |
 
-Both key limits apply. At five requests per minute, a single key can make at most **7,200 requests in 24 hours**. Each lookup, stats or history request uses one of those requests.
+Check `daily_redeem.limit` in [`POST /stats`](#check-your-subscription) for the quota applied to your key. Both key limits apply. At five requests per minute, a single key can make at most **7,200 requests in 24 hours**. Each lookup, stats or history request uses one of those requests.
 
 **Invalid keys.** Ten consecutive `401` responses from the same IP address trigger a **one-hour IP ban**.
 

@@ -3,15 +3,15 @@
   "info": {
     "title": "Midasbuy API for PUBG Mobile",
     "version": "1.0.0",
-    "description": "Independent HTTP API for player lookup and redemption of existing codes. Replace the placeholder URL before sending requests. Start with /info. No UC sales."
+    "description": "Independent HTTP API for player lookup and redemption of existing codes. Start with /info. No UC sales."
   },
   "externalDocs": {
     "url": "https://github.com/exfador/midasbuy-api"
   },
   "servers": [
     {
-      "url": "https://api.example.invalid",
-      "description": "Placeholder only. Set your assigned API base URL before using a key."
+      "url": "https://coxerhub.com/midasbuy",
+      "description": "COXERHUB. Confirm this URL in the bot before using your API key."
     }
   ],
   "security": [
