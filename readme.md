@@ -257,11 +257,11 @@ Both key limits apply. At five requests per minute, a single key can make at mos
 | :--- | :--- |
 | `200` | Read `success`. If false, inspect the localized `message`. |
 | `400` | Check the JSON fields. The body includes `success: false` and a validation message. |
-| `401` | Stop retrying and verify your API key. The body is `{"detail":"error"}`. |
-| `404` | Check the path and method. All four endpoints use POST. The body is `{"detail":"error"}`. |
+| `401` | Stop retrying and verify your API key. |
+| `404` | Check the path and method. All four endpoints use POST. |
 | `429` | Check which limit was reached. Wait for the window to clear, the daily reset or the server to become available. |
 
-Use the status and `success` field in your application logic. The wording of `message` depends on the language selected in the bot.
+Both `401` and `404` return `{"detail":"error"}`. Use the status and `success` field in your application logic. The wording of `message` depends on the language selected in the bot.
 
 <details>
 <summary><b>Redemption and player lookup messages · English</b></summary>
