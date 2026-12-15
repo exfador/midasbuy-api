@@ -2,7 +2,9 @@
 
 # Midasbuy API for PUBG Mobile
 
-Redeem an existing Midasbuy code by **Player ID** in one request. Delivery typically takes **2–10 seconds**. A successful response includes the recipient’s PUBG Mobile nickname.
+**Midasbuy API** is an independent HTTP API for PUBG Mobile player lookup and code redemption. Check the recipient’s nickname with `/info` or send a **Player ID** and an existing code directly to `/redeem`. Delivery typically takes **2–10 seconds**. The success response includes the nickname.
+
+[Документация на русском](./README.ru.md) · [OpenAPI 3.0 specification](./openapi.json) · [cURL, Python and Node.js examples](#quick-start)
 
 > [!IMPORTANT]
 > **We do not sell UC.** Direct UC purchases are only planned. You provide the codes.
@@ -11,7 +13,7 @@ Redeem an existing Midasbuy code by **Player ID** in one request. Delivery typic
 
 **$50/month for API access** · [Get a key from @exfador](https://t.me/exfador) · [Service updates](https://t.me/midasbuyapi)
 
-[Quick start](#quick-start) · [Endpoints](#endpoints) · [Accounts](#accounts-and-telegram-bot) · [Limits](#rate-limits) · [Errors](#errors) · [Roadmap](#roadmap)
+[Quick start](#quick-start) · [Endpoints](#endpoints) · [Accounts](#accounts-and-telegram-bot) · [Limits](#rate-limits) · [Errors](#errors) · [FAQ](#frequently-asked-questions) · [Roadmap](#roadmap)
 
 ## Endpoints
 
@@ -24,17 +26,19 @@ Redeem an existing Midasbuy code by **Player ID** in one request. Delivery typic
 
 ## Quick start
 
+**Using an API client?** Import [openapi.json](./openapi.json) as an OpenAPI 3.0 definition. Replace the placeholder server URL with your API base URL, configure the `x-key` header locally and try `POST /info` first. The examples below use the same request bodies.
+
 1. [Contact @exfador](https://t.me/exfador) for access. The Telegram bot issues your API key.
 2. Connect your Midasbuy account in the bot. Choose English or Russian for response messages.
 3. Set the environment variables below on your server. Use the base URL provided with your access, without a trailing slash.
 
 ```bash
-export MIDASBUY_URL='https://example.com'
+export MIDASBUY_URL='https://api.example.invalid'
 export MIDASBUY_KEY='<api-key>'
 export PLAYER_ID='<player-id>'
 ```
 
-`example.com` is a placeholder. Send **POST** requests with an `x-key` header and a JSON body up to **16 KB**.
+`api.example.invalid` is a placeholder. Send **POST** requests with an `x-key` header and a JSON body up to **16 KB**.
 
 ### Verify the recipient with cURL
 
@@ -309,6 +313,20 @@ Both `401` and `404` return `{"detail":"error"}`. Use the status and `success` f
 - Сервер сейчас перегружен. Повторите запрос через несколько секунд
 
 </details>
+
+## Frequently asked questions
+
+### Is this the official Midasbuy API?
+
+This is an independent service for developers integrating PUBG Mobile code redemption. The documentation covers this service’s endpoints. It does not grant access to Tencent’s partner systems.
+
+### Can I check a PUBG Mobile nickname without redeeming a code?
+
+Yes. Send only `player_id` to [`/info`](#look-up-a-player). You get the nickname, zone and ban status. This endpoint does not validate codes.
+
+### What if I lose the response after submitting a code?
+
+Check [`/history`](#review-redemptions) for the same Player ID and code. If that entry shows `success: true`, the redemption succeeded. A missing entry alone does not establish failure. If the result remains unclear, [contact support](https://t.me/exfador) before retrying.
 
 ## Roadmap
 
